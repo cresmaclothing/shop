@@ -87,7 +87,7 @@ function ProductCardContent({ className, children, ...props }: ComponentProps<"d
   return (
     <div
       data-slot="product-card-content"
-      className={cn("flex flex-col flex-1 py-2.5", className)}
+      className={cn("flex flex-col flex-1 py-3", className)}
       {...props}
     >
       {children}
