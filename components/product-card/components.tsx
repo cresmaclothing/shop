@@ -57,7 +57,7 @@ function ProductCardImage({
   return (
     <div
       data-slot="product-card-image"
-      className={cn("relative aspect-square overflow-hidden", className)}
+      className={cn("relative aspect-[4/5] overflow-hidden bg-[#f5f2ed]", className)}
     >
       {src ? (
         <Image
