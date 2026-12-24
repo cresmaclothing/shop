@@ -148,7 +148,7 @@ function ProductCardPrice({
             <Price
               amount={compareAtAmount}
               currencyCode={compareAtCurrencyCode}
-              className="text-xs text-muted-foreground line-through"
+              className="text-xs text-neutral-400 line-through"
             />
             <DiscountBadge percent={discountPercent} />
           </>
