@@ -130,7 +130,7 @@ function ProductCardPrice({
   return (
     <div data-slot="product-card-price" className={cn(className)}>
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-        <span className="inline-flex items-baseline gap-x-1 text-sm text-foreground">
+        <span className="inline-flex items-baseline gap-x-1 text-sm font-medium tracking-wide text-neutral-900">
           <Price amount={amount} currencyCode={currencyCode} className="text-sm text-foreground" />
           {isRange && (
             <>
