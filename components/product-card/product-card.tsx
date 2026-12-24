@@ -54,7 +54,6 @@ export function ProductCard({ loading, outOfStockText, product, quickShopText }:
           <ProductCardPrice
             amount={product.price.amount}
             currencyCode={product.price.currencyCode}
-            maxAmount={product.maxPrice.amount}
             compareAtAmount={product.compareAtPrice?.amount}
             compareAtCurrencyCode={product.compareAtPrice?.currencyCode}
           />
