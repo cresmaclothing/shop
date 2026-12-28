@@ -14,6 +14,22 @@ export const PRODUCT_FRAGMENT = gql(
     handle
     description
     descriptionHtml
+        sizeGuide: metafield(namespace: "custom", key: "size_guide") {
+      reference {
+        ... on MediaImage {
+          image {
+            url
+            altText
+            width
+            height
+          }
+        }
+        ... on GenericFile {
+          url
+          mimeType
+        }
+      }
+    }
     vendor
     updatedAt
     availableForSale
