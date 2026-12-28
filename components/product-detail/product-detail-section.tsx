@@ -86,7 +86,7 @@ export function ProductDetailSection({
           { name: product.title, path: `/products/${product.handle}` },
         ]}
       />
-      <div className="grid gap-10 lg:grid-cols-10 lg:items-start lg:gap-5">
+      <div className="grid gap-8 lg:grid-cols-10 lg:items-start lg:gap-10">
         <ProductMediaArea product={product} selectedOptionsPromise={selectedOptionsPromise} />
         <ProductInfoArea product={product} variantPromise={variantPromise} />
       </div>
@@ -184,13 +184,15 @@ function ProductInfoArea({
   const hasOptions = options.some((option) => option.values.length > 1);
   const hasStaticHeaderPrice = product.hasUniformPricing && product.hasUniformUnitPricing;
   return (
-    <div className="grid gap-10 lg:sticky lg:top-20 lg:col-span-4">
+    <div className="grid gap-8 lg:sticky lg:top-24 lg:col-span-4">
       <div
         className="grid data-[uniform-price=true]:gap-10"
         data-uniform-price={hasStaticHeaderPrice}
       >
         <div data-slot="product-info-header">
-          <h1 className="text-foreground text-3xl">{product.title}</h1>
+          <h1 className="text-foreground text-2xl font-medium tracking-tight sm:text-3xl">
+  {product.title}
+</h1>
           {product.hasUniformPricing ? (
             <ProductPrice
               amount={product.priceRange.minVariantPrice.amount}
@@ -298,7 +300,7 @@ function ProductInfoContent({
 
   return (
     <ProductForm product={formProduct}>
-      <div className="grid gap-10">
+      <div className="grid gap-7">
         {!product.hasUniformPricing ? (
           <div data-slot="product-info-price">
             {priceSlot ?? <ProductFormPrice fallbackVariant={fallbackVariant} />}
